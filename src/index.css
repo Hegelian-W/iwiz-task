@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Base tweaks for pixel fidelity */
+:root{
+  --max-content-width: 1200px; /* adjust to your Figma artboard */
+  --brand-primary: #5B3CFF; /* replace with Figma color hex */
+  --bg-muted: #f7f8fa;
+}
+
+/* Reset-ish */
+html,body,#root { height: 100%; }
+body {
+  font-family: 'Inter', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color: #0f1724;
+  background: var(--bg-muted);
+}
+
+/* Helpers used by components */
+.container-fixed {
+  max-width: var(--max-content-width);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
